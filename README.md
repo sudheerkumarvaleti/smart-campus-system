@@ -6,7 +6,7 @@
 
 ## 📌 Overview
 
-The Smart Campus System is a full-stack web application designed to streamline academic and administrative processes within a college campus.  
+The Smart Campus System is a full-stack web application designed to streamline academic and administrative processes within a college campus  
 
 It integrates Students, Faculty, and Admin into a single intelligent platform to improve efficiency, transparency, and communication.
 
